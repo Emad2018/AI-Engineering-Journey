@@ -1,0 +1,98 @@
+[
+  {
+    "id": "001",
+    "amount": "250.00",
+    "region": "Cairo",
+    "date": "2025-01-15\n"
+  },
+  {
+    "id": "002",
+    "amount": "1420.50",
+    "region": "Alexandria",
+    "date": "2025-01-18\n"
+  },
+  {
+    "id": "003",
+    "amount": "89.99",
+    "region": "Giza",
+    "date": "2025-02-03\n"
+  },
+  {
+    "id": "005",
+    "amount": "475.25",
+    "region": "Aswan",
+    "date": "2025-03-01\n"
+  },
+  {
+    "id": "006",
+    "amount": "620.00",
+    "region": "PortSaid",
+    "date": "2025-03-19\n"
+  },
+  {
+    "id": "007",
+    "amount": "195.80",
+    "region": "Suez",
+    "date": "2025-04-05\n"
+  },
+  {
+    "id": "008",
+    "amount": "840.00",
+    "region": "Mansoura",
+    "date": "2025-04-22\n"
+  },
+  {
+    "id": "009",
+    "amount": "125.40",
+    "region": "Tanta",
+    "date": "2025-05-09\n"
+  },
+  {
+    "id": "012",
+    "amount": "990.30",
+    "region": "Ismailia",
+    "date": "2025-06-28\n"
+  },
+  {
+    "id": "013",
+    "amount": "75.00",
+    "region": "Faiyum",
+    "date": "2025-07-04\n"
+  },
+  {
+    "id": "014",
+    "amount": "1875.00",
+    "region": "SharmElSheikh",
+    "date": "2025-07-19\n"
+  },
+  {
+    "id": "015",
+    "amount": "340.60",
+    "region": "Zagazig",
+    "date": "2025-08-08\n"
+  },
+  {
+    "id": "017",
+    "amount": "615.90",
+    "region": "Damietta",
+    "date": "2025-09-12\n"
+  },
+  {
+    "id": "018",
+    "amount": "280.00",
+    "region": "Minya",
+    "date": "2025-09-30\n"
+  },
+  {
+    "id": "019",
+    "amount": "1560.45",
+    "region": "BeniSuef",
+    "date": "2025-10-16\n"
+  },
+  {
+    "id": "020",
+    "amount": "730.10",
+    "region": "Sohag",
+    "date": "2025-11-02"
+  }
+]

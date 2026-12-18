@@ -1,0 +1,55 @@
+[
+    {
+        "id": "T001",
+        "Amount": 250,
+        "Region": "Cairo",
+        "Date": "2025-01-15"
+    },
+    {
+        "id": "T002",
+        "Amount": 150,
+        "Region": "Alexandria",
+        "Date": "2025-01-16"
+    },
+    {
+        "id": "T003",
+        "Amount": 300,
+        "Region": "Giza",
+        "Date": "2025-01-17"
+    },
+    {
+        "id": "T004",
+        "Amount": 200,
+        "Region": "London",
+        "Date": "2025-01-18",
+        "Currency": "GBP"
+    },
+    {
+        "id": "T005",
+        "Amount": 400,
+        "Region": "New York",
+        "Date": "2025-01-19",
+        "Currency": "USD"
+    },
+    {
+        "id": "T006",
+        "Amount": 350,
+        "Region": "Tokyo",
+        "Date": "2025-01-20",
+        "Currency": "JPY"
+    },
+    {
+        "id": "T007",
+        "Amount": 500,
+        "Region": "Berlin",
+        "Date": "2025-01-21",
+        "Currency": "EUR"
+    },
+    {
+        "id": "T008",
+        "Amount": 600,
+        "Region": "Sydney",
+        "Date": "2025-01-22",
+        "Currency": "AUD"
+    }
+]
