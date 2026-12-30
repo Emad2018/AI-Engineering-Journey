@@ -98,3 +98,11 @@ Avoid unnecessary theory.
 Explain difficult concepts step by step.
 
 Prioritize understanding over speed.
+
+# Repository Standards
+
+- Use the `ml-learning-mentor` skill (`.github/skills/ml-learning-mentor/SKILL.md`) for learning material.
+- Keep the root folder names. Never rename or delete existing content; inspect before modifying.
+- Name notebooks `NN_Topic_Name.ipynb` and keep them valid Jupyter JSON.
+- Follow the standards in `.github/skills/ml-learning-mentor/references/`.
+- Never invent experimental results.
