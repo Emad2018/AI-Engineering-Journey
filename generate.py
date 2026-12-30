@@ -175,7 +175,7 @@ def notes_and_projects() -> None:
     projects = ["01_Python_Projects", "02_Data_Analysis_Projects", "03_Machine_Learning_Projects",
                 "04_Deep_Learning_Projects", "05_Generative_AI_Projects", "06_AI_Agent_Projects",
                 "07_MLOps_Projects"]
-    done = sorted(p.name for p in (ROOT / "projects").iterdir() if p.is_dir() and p.name not in projects)
+    done = sorted(p.name for p in (ROOT / "projects").glob("*") if p.is_dir() and p.name not in projects)
     write(ROOT / "projects" / "README.md", "# Projects\n\n## By area\n\n"
           + "\n".join(f"- [{title(p)}]({p}/README.md)" for p in projects)
           + "\n\n## Existing projects\n\n" + "\n".join(f"- [{p}]({p}/)" for p in done)
