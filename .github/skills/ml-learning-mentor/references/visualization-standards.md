@@ -9,3 +9,4 @@
 - Use Matplotlib or Seaborn for static charts, Plotly when interaction helps.
 - Follow each chart with a short interpretation.
 - Plot only data produced by executed code.
+- Conceptual illustrations (functions, geometry, decision boundaries, synthetic data) are encouraged. Generate them with code and label synthetic data as such.

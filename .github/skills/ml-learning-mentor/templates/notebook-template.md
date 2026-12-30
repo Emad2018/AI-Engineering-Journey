@@ -54,22 +54,26 @@ TODO (add a code cell)
 
 TODO
 
-## 13. Real-World Use Cases
+## 13. Comparisons with Alternatives
 
 TODO
 
-## 14. Exercises
+## 14. Real-World Use Cases
 
 TODO
 
-## 15. Knowledge Check
+## 15. Exercises
 
 TODO
 
-## 16. Summary
+## 16. Knowledge Check
 
 TODO
 
-## 17. References
+## 17. Summary
+
+TODO
+
+## 18. References
 
 TODO

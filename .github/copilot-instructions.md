@@ -101,7 +101,10 @@ Prioritize understanding over speed.
 
 # Repository Standards
 
-- Use the `ml-learning-mentor` skill (`.github/skills/ml-learning-mentor/SKILL.md`) for learning material.
+- For any educational repository task, use the `/ml-learning-mentor` skill (`.github/skills/ml-learning-mentor/SKILL.md`).
+- A folder path I give is the scope of the task. Follow the skill's workflow: inspect existing content first, then discover the curriculum and missing topics yourself, without asking me for a topic list.
+- Follow the skill's educational, coding, visualization, comparison and documentation standards.
+- When generating learning material, "Avoid unnecessary theory", "Keep implementations simple" and "Do not generate unrelated files" do not reduce the coverage the skill requires. The exercise rules above still apply: do not include solutions to my exercises.
 - Keep the root folder names. Never rename or delete existing content; inspect before modifying.
 - Name notebooks `NN_Topic_Name.ipynb` and keep them valid Jupyter JSON.
 - Follow the standards in `.github/skills/ml-learning-mentor/references/`.

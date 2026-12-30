@@ -55,4 +55,8 @@ Install heavier libraries (PyTorch, TensorFlow, Transformers, LangChain, MLflow,
 2. Start from the [notebook template](.github/skills/ml-learning-mentor/templates/notebook-template.md) and follow the standards above.
 3. Update [learning progress](LEARNING_PROGRESS.md).
 
-With GitHub Copilot, ask it to use the [`ml-learning-mentor` skill](.github/skills/ml-learning-mentor/SKILL.md).
+With GitHub Copilot, ask it to use the [`ml-learning-mentor` skill](.github/skills/ml-learning-mentor/SKILL.md). A folder is enough; it discovers the topics itself:
+
+```text
+Use the /ml-learning-mentor skill. Discover and develop the entire 04_Machine_Learning/ folder.
+```

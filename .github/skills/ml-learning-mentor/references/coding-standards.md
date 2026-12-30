@@ -12,7 +12,15 @@
 - Use virtual environments. Avoid unnecessary abstractions and dependencies.
 - Explain the implementation and important design decisions.
 
+## Educational and professional implementations
+
+- Educational: from scratch, readable, one idea at a time. Say that it is not for production.
+- Professional: library-based, with pipelines, validation and error handling.
+- Where both exist, check that they agree on the same data and explain any differences.
+
 ## Layout for code that outgrows a notebook
+
+Move code into modules when more than one notebook uses it.
 
 Create only the files a topic actually needs.
 

@@ -5,7 +5,10 @@ Whenever several models apply, compare all of:
 | Criterion | Question |
 |---|---|
 | Mathematical foundations | What is being modelled or optimized? |
-| Core algorithm | How is it fitted? |
+| Core concept | What is the central idea? |
+| Core algorithm | How does it work and how is it fitted? |
+| Performance and metrics | Which metrics matter, and what did experiments show? |
+| When to use / avoid | Which situations favour or rule it out? |
 | Advantages | Where does it excel? |
 | Limitations | Where does it fail? |
 | Assumptions | What must hold for the data? |

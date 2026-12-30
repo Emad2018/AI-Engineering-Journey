@@ -13,8 +13,8 @@ SECTIONS = [
     "Learning Objectives", "Prerequisites", "Introduction", "Conceptual Understanding",
     "Mathematical Foundations", "How It Works", "Algorithms and Models",
     "Python Implementation", "Practical Examples", "Visualization", "Model Evaluation",
-    "Advantages and Limitations", "Real-World Use Cases", "Exercises", "Knowledge Check",
-    "Summary", "References",
+    "Advantages and Limitations", "Comparisons with Alternatives", "Real-World Use Cases",
+    "Exercises", "Knowledge Check", "Summary", "References",
 ]
 CRITERIA = [
     "Mathematical foundations", "Core algorithm", "Advantages", "Limitations", "Assumptions",
@@ -83,6 +83,7 @@ def notebook(name: str, topic: str, area: str, prereq: str, path_key: str) -> st
         "Visualization": "TODO: Charts that build intuition.",
         "Model Evaluation": "TODO: Metrics and validation. Report only results you actually ran.",
         "Advantages and Limitations": "TODO: Strengths, weaknesses, assumptions and common mistakes.",
+        "Comparisons with Alternatives": "TODO: Alternative approaches and when to prefer each.",
         "Real-World Use Cases": "TODO: Applications, including automotive or embedded examples where relevant.",
         "Exercises": "1. TODO: Beginner exercise.\n2. TODO: Intermediate exercise.\n3. TODO: Advanced exercise.",
         "Knowledge Check": "1. TODO: Why does this exist?\n2. TODO: When should you not use it?",

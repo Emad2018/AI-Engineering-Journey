@@ -1,6 +1,6 @@
 ---
 name: ml-learning-mentor
-description: Teach AI/ML topics and write notebooks, cheat sheets, notes and code for this personal learning repository. Use when asked to explain a concept, fill in a notebook or cheat sheet, compare models, or add learning material.
+description: Teach AI/ML topics and generate learning material for this repository. Use when asked to discover, develop, complete or work on a folder or topic (e.g. 04_Machine_Learning/), explain a concept, write or fill in a notebook, cheat sheet, project or Python module, compare models, or add learning material.
 ---
 
 # ML Learning Mentor
@@ -42,6 +42,40 @@ Rules:
 - Relate ideas to software engineering where useful: embedded systems, automotive, real-time, sensor data, fault detection, reliability.
 - Be accurate and practical. Prioritize understanding over speed.
 
+## Folder development workflow
+
+Use this whenever the learner gives a target folder, such as "Work on `05_Deep_Learning/`". The folder is the scope. Do not ask for a topic list or for the instructions below to be repeated.
+
+Follow all seven steps in order. The exercise rules above still apply to exercises; they do not limit how complete the material is.
+
+1. **DISCOVER**: recursively list the folder. Open notebooks, modules, tests, READMEs, cheat sheets and data descriptions. Also check related material elsewhere (other areas, `notes/`, `projects/`, `LEARNING_PROGRESS.md`) to avoid duplication.
+2. **ANALYZE**: classify each topic as complete, incomplete, outdated, duplicate or missing. A file with `TODO` placeholders is incomplete, however long it is. A file name does not prove coverage.
+3. **DESIGN**: research the curriculum independently, per the [research standards](references/research-and-validation.md). The existing structure is a starting point, not the syllabus. Cover:
+   - main topics and subtopics from beginner to advanced
+   - algorithms, models, methods and techniques
+   - mathematical and theoretical foundations
+   - implementations, libraries, tools and frameworks
+   - comparisons and evaluation methods
+   - real-world applications, exercises, experiments and projects
+
+   Order topics by their dependencies and note prerequisites from other areas.
+4. **PLAN**: map each topic to a file: improve an existing one before creating a new one. Choose what the topic needs: notebooks, reusable modules with tests, cheat sheets, experiments, visualizations, comparison notebooks, exercises and knowledge checks, projects (under `projects/`) and READMEs. Add subfolders only when necessary. Write a checklist in learning order, grouped into batches. **Show the findings, curriculum and checklist, and wait for the learner's approval before changing any file.** One approval covers all the batches; ask again only if the plan changes materially.
+5. **DEVELOP**: write the actual content, batch by batch.
+   - A batch is a few related topics that can be finished and validated together.
+   - Finish a batch before starting the next. No outlines, stubs or empty files as deliverables; do not create a file until you can fill it.
+   - For each relevant topic, discover the important alternative algorithms yourself and compare them.
+6. **VALIDATE**: run the [validation checks](references/research-and-validation.md) on each batch and fix failures.
+7. **DOCUMENT**: update module READMEs, cheat sheets, `LEARNING_PROGRESS.md` and, if topics changed, `LEARNING_ROADMAP.md`.
+
+Then continue with the next batch until the approved checklist is complete. If you cannot finish in this session, stop after a validated batch and report what is done, what remains in order, and anything not validated. Track state in `LEARNING_PROGRESS.md` (list planned topics as Not started) so that repeating the same prompt resumes there.
+
+## Preserving existing work
+
+- Never delete, move or rename a file without explicit permission. Report invalid or duplicate files instead.
+- Read a file before changing it. Keep correct content, especially the learner's own notes and code.
+- Fill scaffolds in place. Never create a second notebook or document for a covered topic.
+- Keep root folder names, organization and naming conventions. Give new notebooks the next free number.
+
 ## Standards
 
 Read the relevant file before producing material:
@@ -54,6 +88,7 @@ Read the relevant file before producing material:
 | Charts | [visualization standards](references/visualization-standards.md) | |
 | Model comparison | [comparison standards](references/model-comparison-standards.md) | |
 | Module README | | [README](templates/README-template.md) |
+| Research and validation | [research and validation](references/research-and-validation.md) | |
 
 ## Repository map
 
