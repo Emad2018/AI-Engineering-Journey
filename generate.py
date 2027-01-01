@@ -107,6 +107,10 @@ def notebook(name: str, topic: str, area: str, prereq: str, path_key: str) -> st
     }, indent=1, ensure_ascii=False)
 
 
+def split_names(names: str) -> list[str]:
+    return [n for n in names.split(", ") if n]
+
+
 def children(topics: dict, parent: str) -> list[str]:
     return [t for t in topics if t.startswith(parent + "/") and "/" not in t[len(parent) + 1:]]
 
@@ -137,8 +141,8 @@ def area_scaffold(folder, area, topics, cheat, extra, prereq) -> None:
     for topic, names in topics.items():
         directory = ROOT / folder / topic
         parts = topic.split("/")
-        stems = [f"{i:02d}_{n}" for i, n in enumerate(names.split(", "), 1)]
-        for stem, name in zip(stems, names.split(", ")):
+        stems = [f"{i:02d}_{n}" for i, n in enumerate(split_names(names), 1)]
+        for stem, name in zip(stems, split_names(names)):
             write(directory / f"{stem}.ipynb",
                   notebook(name, title(parts[-1]), area, prereq, f"{folder}/{topic}/{stem}"))
         subs = children(topics, topic)
@@ -146,7 +150,7 @@ def area_scaffold(folder, area, topics, cheat, extra, prereq) -> None:
         nb_links = "\n".join(f"- [{title(s)}]({s}.ipynb)" for s in stems)
         parent = title(parts[-2]) if len(parts) > 1 else area
         write(directory / "README.md",
-              f"# {title(parts[-1])}\n\n## Notebooks\n\n{nb_links}\n\n"
+              f"# {title(parts[-1])}\n\n" + (f"## Notebooks\n\n{nb_links}\n\n" if stems else "")
               + (f"## Subtopics\n\n{sub_links}\n" if subs else "")
               + f"[Back to {parent}](../README.md)")
     links = []
@@ -154,6 +158,8 @@ def area_scaffold(folder, area, topics, cheat, extra, prereq) -> None:
         links.append(f"- [{title(topic)}]({topic}/README.md)")
         links += [f"  - [{title(s.split('/')[-1])}]({s}/README.md)" for s in children(topics, topic)]
     links.append(f"- [Cheat Sheets]({cheat}/README.md)")
+    if (ROOT / folder / "EXTRA_READING.md").exists():
+        links.append("- [Extra reading](EXTRA_READING.md)")
     existing = "".join(f"- [{label}]({f})\n" for label, f in EXISTING.get(folder, []))
     write(ROOT / folder / "README.md",
           f"# {area}\n\n**Prerequisites:** {prereq}\n\n## Modules\n\n" + "\n".join(links) + "\n\n"
@@ -191,10 +197,10 @@ def global_docs() -> None:
         curriculum.append(f"### [{area}]({folder}/README.md)\n\n" + " · ".join(
             f"[{title(t)}]({folder}/{t}/README.md)" for t in topics if "/" not in t)
             + f" · [Cheat Sheets]({folder}/{cheat}/README.md)\n")
-        total = sum(len(n.split(", ")) for n in topics.values())
+        total = sum(len(split_names(n)) for n in topics.values())
         rows = "\n".join(
-            f"| [{' / '.join(title(p) for p in t.split('/'))}]({folder}/{t}/README.md) | {len(n.split(', '))} | 0 | Not started |"
-            for t, n in topics.items())
+            f"| [{' / '.join(title(p) for p in t.split('/'))}]({folder}/{t}/README.md) | {len(split_names(n))} | 0 | Not started |"
+            for t, n in topics.items() if split_names(n))
         progress.append(f"## {area} (0 / {total})\n\n| Module | Notebooks | Completed | Status |\n|---|---|---|---|\n{rows}\n")
 
     write(ROOT / "LEARNING_PROGRESS.md",

@@ -26,18 +26,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Data Visualization
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Feature Engineering
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Data Preprocessing
 
 | Concept | One-line explanation | When to use |
@@ -45,18 +33,6 @@
 | TODO | TODO | TODO |
 
 ## SQL for Data Analysis
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Statistical Analysis
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Data Storytelling
 
 | Concept | One-line explanation | When to use |
 |---|---|---|

@@ -2,12 +2,6 @@
 
 > Placeholder. Fill in as you complete each module.
 
-## Generative AI Fundamentals
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## LLM Fundamentals
 
 | Item | Usage | Notes |
@@ -69,30 +63,6 @@
 | TODO | TODO | TODO |
 
 ## LLM Security
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Multimodal AI
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Local LLMs
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Quantization
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Inference Optimization
 
 | Item | Usage | Notes |
 |---|---|---|

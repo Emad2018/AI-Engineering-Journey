@@ -2,12 +2,6 @@
 
 > Placeholder. Fill in as you complete each module.
 
-## Generative AI Fundamentals
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## LLM Fundamentals
 
 | Mistake | Why it happens | Fix |
@@ -69,30 +63,6 @@
 | TODO | TODO | TODO |
 
 ## LLM Security
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Multimodal AI
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Local LLMs
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Quantization
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Inference Optimization
 
 | Mistake | Why it happens | Fix |
 |---|---|---|

@@ -2,49 +2,7 @@
 
 > Placeholder. Fill in as you complete each module.
 
-## Fundamentals
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Advanced Python
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Data Structures
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Object Oriented Programming
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Functional Programming
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Modules and Packages
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Error Handling
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## File Handling
 
 | Name | Formula | Symbols |
 |---|---|---|
@@ -75,12 +33,6 @@
 | TODO | TODO | TODO |
 
 ## Testing
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Design Patterns
 
 | Name | Formula | Symbols |
 |---|---|---|

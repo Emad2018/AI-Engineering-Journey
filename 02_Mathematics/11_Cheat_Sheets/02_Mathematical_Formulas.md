@@ -26,12 +26,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Descriptive Statistics
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Inferential Statistics
 
 | Name | Formula | Symbols |
@@ -44,19 +38,7 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Discrete Mathematics
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Information Theory
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Mathematics for Neural Networks
 
 | Name | Formula | Symbols |
 |---|---|---|

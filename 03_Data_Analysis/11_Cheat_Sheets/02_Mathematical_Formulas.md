@@ -26,18 +26,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Data Visualization
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Feature Engineering
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Data Preprocessing
 
 | Name | Formula | Symbols |
@@ -45,18 +33,6 @@
 | TODO | TODO | TODO |
 
 ## SQL for Data Analysis
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Statistical Analysis
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Data Storytelling
 
 | Name | Formula | Symbols |
 |---|---|---|

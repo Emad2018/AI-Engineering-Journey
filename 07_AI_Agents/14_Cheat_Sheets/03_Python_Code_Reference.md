@@ -20,49 +20,13 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Function Calling
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Agent Memory
 
 | Task | Snippet | Notes |
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Planning and Reasoning
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Multi Agent Systems
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Agent Frameworks
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## LangChain
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## LangGraph
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Agentic RAG
 
 | Task | Snippet | Notes |
 |---|---|---|

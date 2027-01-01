@@ -33,10 +33,12 @@ An interrupted parallel run once used up the quota and lost all progress. Theref
 
 ## 3. Folder workflow
 
+Focus on the topics that matter most to the learner, not on complete coverage.
+
 The folder the learner gives is the scope. Do not ask for a topic list.
 
 1. **Inspect** the folder (notebooks, code, READMEs, cheat sheets) and `LEARNING_PROGRESS.md`. A file with `TODO` placeholders is unfinished. A file name does not prove coverage.
-2. **Plan**: find missing and outdated topics, order them by dependency, and map each to a file. Improve existing files before adding new ones.
+2. **Plan**: cover the core notebooks listed in `curriculum.py`, in order. Do not create notebooks for topics in `EXTRA_READING.md` unless the learner asks. If an essential topic is missing from both, propose it in the checklist. Otherwise add a one-line summary to `EXTRA_READING.md`.
 3. **Show the checklist and wait for approval.** One approval covers the whole plan. Then write it to `LEARNING_PROGRESS.md`.
 4. **For each notebook, in order**: write it section by section, [validate](references/research-and-validation.md), fix, link it from the module `README.md`, tick it.
 5. **Write the comparison notebook last** (section 4).

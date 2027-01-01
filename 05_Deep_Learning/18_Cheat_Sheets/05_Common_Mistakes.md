@@ -38,12 +38,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Recurrent Neural Networks
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## LSTM and GRU
 
 | Mistake | Why it happens | Fix |
@@ -62,43 +56,7 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Computer Vision
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Natural Language Processing
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Autoencoders
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## GANs
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Diffusion Models
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## PyTorch
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## TensorFlow and Keras
 
 | Mistake | Why it happens | Fix |
 |---|---|---|

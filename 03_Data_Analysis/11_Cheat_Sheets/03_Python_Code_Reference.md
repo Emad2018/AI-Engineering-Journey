@@ -26,18 +26,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Data Visualization
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Feature Engineering
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Data Preprocessing
 
 | Task | Snippet | Notes |
@@ -45,18 +33,6 @@
 | TODO | TODO | TODO |
 
 ## SQL for Data Analysis
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Statistical Analysis
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Data Storytelling
 
 | Task | Snippet | Notes |
 |---|---|---|

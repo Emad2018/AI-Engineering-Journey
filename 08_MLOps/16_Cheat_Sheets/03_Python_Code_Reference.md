@@ -8,24 +8,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Experiment Tracking
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Registry
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## ML Pipelines
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Data Versioning
 
 | Task | Snippet | Notes |
@@ -33,12 +15,6 @@
 | TODO | TODO | TODO |
 
 ## Model Deployment
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Serving
 
 | Task | Snippet | Notes |
 |---|---|---|
@@ -57,12 +33,6 @@
 | TODO | TODO | TODO |
 
 ## Docker
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Kubernetes
 
 | Task | Snippet | Notes |
 |---|---|---|

@@ -2,49 +2,7 @@
 
 > Placeholder. Fill in as you complete each module.
 
-## Fundamentals
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Advanced Python
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Data Structures
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Object Oriented Programming
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Functional Programming
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Modules and Packages
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Error Handling
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## File Handling
 
 | Item | Usage | Notes |
 |---|---|---|
@@ -75,12 +33,6 @@
 | TODO | TODO | TODO |
 
 ## Testing
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Design Patterns
 
 | Item | Usage | Notes |
 |---|---|---|

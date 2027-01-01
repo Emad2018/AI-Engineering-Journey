@@ -26,12 +26,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Descriptive Statistics
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Inferential Statistics
 
 | Item | Usage | Notes |
@@ -44,19 +38,7 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Discrete Mathematics
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Information Theory
-
-| Item | Usage | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Mathematics for Neural Networks
 
 | Item | Usage | Notes |
 |---|---|---|

@@ -20,49 +20,13 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Function Calling
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Agent Memory
 
 | Name | Formula | Symbols |
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Planning and Reasoning
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Multi Agent Systems
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Agent Frameworks
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## LangChain
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## LangGraph
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Agentic RAG
 
 | Name | Formula | Symbols |
 |---|---|---|

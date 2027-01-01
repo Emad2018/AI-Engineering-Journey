@@ -20,31 +20,7 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Semi Supervised Learning
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Reinforcement Learning
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Feature Engineering
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Model Evaluation
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Interpretability
 
 | Task | Snippet | Notes |
 |---|---|---|

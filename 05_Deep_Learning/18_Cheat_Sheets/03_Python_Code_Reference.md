@@ -38,12 +38,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Recurrent Neural Networks
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## LSTM and GRU
 
 | Task | Snippet | Notes |
@@ -62,43 +56,7 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Computer Vision
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Natural Language Processing
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Autoencoders
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## GANs
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Diffusion Models
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## PyTorch
-
-| Task | Snippet | Notes |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## TensorFlow and Keras
 
 | Task | Snippet | Notes |
 |---|---|---|

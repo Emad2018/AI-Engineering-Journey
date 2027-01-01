@@ -2,10 +2,8 @@
 
 ## Notebooks
 
-- [Introduction to Deep Learning](01_Introduction_to_Deep_Learning.ipynb)
-- [Activation Functions](02_Activation_Functions.ipynb)
-- [Loss Functions](03_Loss_Functions.ipynb)
-- [Training Loop and Hyperparameters](04_Training_Loop_and_Hyperparameters.ipynb)
-- [Weight Initialization](05_Weight_Initialization.ipynb)
+- [Activation Functions](01_Activation_Functions.ipynb)
+- [Loss Functions](02_Loss_Functions.ipynb)
+- [Training Loop and Hyperparameters](03_Training_Loop_and_Hyperparameters.ipynb)
 
 [Back to Deep Learning](../README.md)

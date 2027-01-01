@@ -2,12 +2,6 @@
 
 > Placeholder. Fill in as you complete each module.
 
-## Generative AI Fundamentals
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## LLM Fundamentals
 
 | Concept | One-line explanation | When to use |
@@ -69,30 +63,6 @@
 | TODO | TODO | TODO |
 
 ## LLM Security
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Multimodal AI
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Local LLMs
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Quantization
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Inference Optimization
 
 | Concept | One-line explanation | When to use |
 |---|---|---|

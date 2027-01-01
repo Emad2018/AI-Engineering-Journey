@@ -2,9 +2,6 @@
 
 ## Notebooks
 
-- [CI/CD Fundamentals](01_CI_CD_Fundamentals.ipynb)
-- [GitHub Actions for ML](02_GitHub_Actions_for_ML.ipynb)
-- [Testing Data and Models](03_Testing_Data_and_Models.ipynb)
-- [Continuous Training](04_Continuous_Training.ipynb)
+- [GitHub Actions for ML](01_GitHub_Actions_for_ML.ipynb)
 
 [Back to MLOps](../README.md)

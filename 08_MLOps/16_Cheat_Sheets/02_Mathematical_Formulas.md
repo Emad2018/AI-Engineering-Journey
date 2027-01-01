@@ -8,24 +8,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Experiment Tracking
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Registry
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## ML Pipelines
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Data Versioning
 
 | Name | Formula | Symbols |
@@ -33,12 +15,6 @@
 | TODO | TODO | TODO |
 
 ## Model Deployment
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Serving
 
 | Name | Formula | Symbols |
 |---|---|---|
@@ -57,12 +33,6 @@
 | TODO | TODO | TODO |
 
 ## Docker
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Kubernetes
 
 | Name | Formula | Symbols |
 |---|---|---|

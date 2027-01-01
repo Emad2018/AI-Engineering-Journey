@@ -26,18 +26,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Data Visualization
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Feature Engineering
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Data Preprocessing
 
 | Mistake | Why it happens | Fix |
@@ -45,18 +33,6 @@
 | TODO | TODO | TODO |
 
 ## SQL for Data Analysis
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Statistical Analysis
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Data Storytelling
 
 | Mistake | Why it happens | Fix |
 |---|---|---|

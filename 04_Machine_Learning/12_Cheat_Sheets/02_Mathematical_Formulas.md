@@ -20,31 +20,7 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Semi Supervised Learning
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Reinforcement Learning
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Feature Engineering
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Model Evaluation
-
-| Name | Formula | Symbols |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Interpretability
 
 | Name | Formula | Symbols |
 |---|---|---|

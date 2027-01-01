@@ -8,24 +8,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Experiment Tracking
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Registry
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## ML Pipelines
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Data Versioning
 
 | Concept | One-line explanation | When to use |
@@ -33,12 +15,6 @@
 | TODO | TODO | TODO |
 
 ## Model Deployment
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Serving
 
 | Concept | One-line explanation | When to use |
 |---|---|---|
@@ -57,12 +33,6 @@
 | TODO | TODO | TODO |
 
 ## Docker
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Kubernetes
 
 | Concept | One-line explanation | When to use |
 |---|---|---|

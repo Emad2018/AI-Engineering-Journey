@@ -26,12 +26,6 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Descriptive Statistics
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Inferential Statistics
 
 | Mistake | Why it happens | Fix |
@@ -44,19 +38,7 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Discrete Mathematics
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Information Theory
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Mathematics for Neural Networks
 
 | Mistake | Why it happens | Fix |
 |---|---|---|

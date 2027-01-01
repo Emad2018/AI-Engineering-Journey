@@ -20,31 +20,7 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Semi Supervised Learning
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Reinforcement Learning
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Feature Engineering
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Model Evaluation
-
-| Concept | One-line explanation | When to use |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Interpretability
 
 | Concept | One-line explanation | When to use |
 |---|---|---|

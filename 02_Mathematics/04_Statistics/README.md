@@ -2,9 +2,6 @@
 
 ## Notebooks
 
-- [Statistics Fundamentals](01_Statistics_Fundamentals.ipynb)
-- [Sampling Methods](02_Sampling_Methods.ipynb)
-- [Maximum Likelihood Estimation](03_Maximum_Likelihood_Estimation.ipynb)
-- [Bayesian Statistics](04_Bayesian_Statistics.ipynb)
+- [Maximum Likelihood Estimation](01_Maximum_Likelihood_Estimation.ipynb)
 
 [Back to Mathematics for AI/ML](../README.md)

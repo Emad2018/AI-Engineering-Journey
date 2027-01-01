@@ -20,31 +20,7 @@
 |---|---|---|
 | TODO | TODO | TODO |
 
-## Semi Supervised Learning
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Reinforcement Learning
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Feature Engineering
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
 ## Model Evaluation
-
-| Mistake | Why it happens | Fix |
-|---|---|---|
-| TODO | TODO | TODO |
-
-## Model Interpretability
 
 | Mistake | Why it happens | Fix |
 |---|---|---|
