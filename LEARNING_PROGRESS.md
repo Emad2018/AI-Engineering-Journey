@@ -2,6 +2,9 @@
 
 Status values: Not started, In progress, Done. A notebook counts as completed when it meets the [notebook standards](NOTEBOOK_STANDARDS.md#definition-of-done).
 
+## Current work: lab format
+- [x] 04_Machine_Learning/02_Supervised_Learning/02_Classification/01_Logistic_Regression.ipynb (reference lab, waiting for learner review)
+
 ## Python Programming (0 / 8)
 
 | Module | Notebooks | Completed | Status |
@@ -36,13 +39,13 @@ Status values: Not started, In progress, Done. A notebook counts as completed wh
 | [Data Preprocessing](03_Data_Analysis/07_Data_Preprocessing/README.md) | 1 | 0 | Not started |
 | [SQL for Data Analysis](03_Data_Analysis/08_SQL_for_Data_Analysis/README.md) | 2 | 0 | Not started |
 
-## Classical Machine Learning (0 / 25)
+## Classical Machine Learning (1 / 25)
 
 | Module | Notebooks | Completed | Status |
 |---|---|---|---|
 | [ML Fundamentals](04_Machine_Learning/01_ML_Fundamentals/README.md) | 4 | 0 | Not started |
 | [Supervised Learning / Regression](04_Machine_Learning/02_Supervised_Learning/01_Regression/README.md) | 2 | 0 | Not started |
-| [Supervised Learning / Classification](04_Machine_Learning/02_Supervised_Learning/02_Classification/README.md) | 4 | 0 | Not started |
+| [Supervised Learning / Classification](04_Machine_Learning/02_Supervised_Learning/02_Classification/README.md) | 4 | 1 | In progress |
 | [Supervised Learning / Model Selection](04_Machine_Learning/02_Supervised_Learning/04_Model_Selection/README.md) | 1 | 0 | Not started |
 | [Supervised Learning / Hyperparameter Tuning](04_Machine_Learning/02_Supervised_Learning/05_Hyperparameter_Tuning/README.md) | 1 | 0 | Not started |
 | [Unsupervised Learning / Clustering](04_Machine_Learning/03_Unsupervised_Learning/01_Clustering/README.md) | 3 | 0 | Not started |

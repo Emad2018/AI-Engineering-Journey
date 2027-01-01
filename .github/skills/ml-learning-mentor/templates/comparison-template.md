@@ -10,7 +10,7 @@ TODO: The task and the models compared, linking each model's notebook.
 
 ## 2. Experimental Setup
 
-TODO: Data, splits, preprocessing, tuning budget, metrics (add code cells).
+TODO: Data, splits, tuning budget, metrics (add code cells). For classification, use `ml_lab` so every model gets the same pipeline.
 
 ## 3. Results
 

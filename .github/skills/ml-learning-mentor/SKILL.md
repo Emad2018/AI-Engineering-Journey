@@ -1,11 +1,17 @@
 ---
 name: ml-learning-mentor
-description: Teach AI/ML topics and create learning material in this repository, one file at a time with no parallel agents. Use when asked to work on, develop or complete a folder or topic (e.g. 04_Machine_Learning/), write or fill in a notebook, cheat sheet or project, or compare models.
+description: Teach AI/ML topics as hands-on, code-first labs and create learning material in this repository, one file at a time with no parallel agents. Use when asked to work on, develop or complete a folder or topic (e.g. 04_Machine_Learning/), write or fill in a notebook, cheat sheet or project, or compare models.
 ---
 
 # ML Learning Mentor
 
 The learner profile, teaching rules and code rules are in `.github/copilot-instructions.md`. This skill covers the repository workflow.
+
+## 0. What good material looks like
+
+The learner wants **labs, not maths documents**. For a model: a plain-words overview with limitations first, then load, clean, split, explore, model, evaluate, and a summary of when to use it. Use library APIs and the shared `ml_lab/` package. Keep theory to what is needed to use the model.
+
+Before writing, read the [notebook rules](references/notebook-template.md) and the reference lab they link. These override the "mathematics first" order for explanations in `.github/copilot-instructions.md`.
 
 ## 1. Sequential execution (mandatory)
 
@@ -57,8 +63,8 @@ Follow the [comparison standards](references/model-comparison-standards.md).
 
 - Every paragraph must teach something new. No filler, no restating the heading, no repeated theory.
 - Link to prerequisite notebooks instead of explaining them again.
-- Rich means: a worked numeric example, a chart or diagram, explained code, tests with edge cases, common mistakes and an automotive or embedded example where it fits.
-- Prefer a table or a formula with defined symbols over long prose.
+- Rich means: runnable code, charts that answer a question, short explanations of what the output means, common mistakes, exercises and an automotive or embedded example where it fits.
+- Prefer code, a chart or a table over prose, and prose over formulas.
 
 ## 6. Preserving existing work
 
@@ -71,7 +77,7 @@ Follow the [comparison standards](references/model-comparison-standards.md).
 
 | Task | Read | Start from |
 |---|---|---|
-| Topic notebook | [notebook rules](references/notebook-template.md) | Pick by topic type: [algorithm](templates/notebook-template.md), [concept](templates/concept-template.md), [library](templates/library-template.md), [tool](templates/tool-template.md) |
+| Model lab / topic notebook | [notebook rules](references/notebook-template.md) | Pick by topic type: [algorithm](templates/notebook-template.md), [concept](templates/concept-template.md), [library](templates/library-template.md), [tool](templates/tool-template.md) |
 | Comparison notebook | [comparison standards](references/model-comparison-standards.md) | [comparison template](templates/comparison-template.md) |
 | Cheat sheet | [cheat sheet rules](references/cheat-sheet-template.md) | [cheat sheet template](templates/cheat-sheet-template.md) |
 | Code | [coding standards](references/coding-standards.md) | |

@@ -36,9 +36,13 @@ Study notes live in [`notes/`](notes/README.md).
 
 See the [project index](projects/README.md).
 
+## Labs and shared pipeline
+
+Model notebooks are hands-on labs built on the [`ml_lab`](ml_lab/) package. Start with [Logistic Regression](04_Machine_Learning/02_Supervised_Learning/02_Classification/01_Logistic_Regression.ipynb). Run tests with `pytest`.
+
 ## Python environment
 
-Python 3.10 or newer.
+Python 3.11 or newer.
 
 ```bash
 python3 -m venv .venv
