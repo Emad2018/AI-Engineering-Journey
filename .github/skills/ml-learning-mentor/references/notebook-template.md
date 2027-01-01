@@ -1,56 +1,41 @@
 # Notebook Standards
 
+For topic notebooks. Comparison notebooks follow the [comparison standards](model-comparison-standards.md).
+
 ## Structure
 
-One `# Topic Name` title, a short introduction and a table of contents, followed by these `##` sections in order:
+A `# Topic Name` title, one-paragraph introduction (the problem it solves), learning objectives, prerequisites as links, and a table of contents. Then these `##` sections:
 
-1. Learning Objectives
-2. Prerequisites
-3. Introduction
-4. Conceptual Understanding
-5. Mathematical Foundations
-6. How It Works
-7. Algorithms and Models
-8. Python Implementation
-9. Practical Examples
-10. Visualization
-11. Model Evaluation
-12. Advantages and Limitations
-13. Comparisons with Alternatives
-14. Real-World Use Cases
-15. Exercises
-16. Knowledge Check
-17. Summary
-18. References
+| # | Section | Content |
+|---|---|---|
+| 1 | Intuition | Why it exists, the core idea, an everyday or automotive analogy |
+| 2 | Mathematics | Define each symbol before use; explain each derivation step; one numeric example by hand |
+| 3 | How It Works | The algorithm step by step, with a diagram or small trace |
+| 4 | Implementation | `### From scratch` (if it aids understanding) and `### With the library`; each code cell followed by a line-by-line explanation and the reason for each design choice; tests with edge cases |
+| 5 | Experiments and Visualization | Real or labelled synthetic data, simple baseline, metrics, charts, the effect of the main hyperparameters, interpretation |
+| 6 | When to Use It | Strengths, limitations, assumptions, key hyperparameters, complexity, real-world uses. About this method only |
+| 7 | Common Mistakes | Mistake, why it happens, fix |
+| 8 | Exercises and Knowledge Check | Beginner to advanced, hints only, no solutions; questions that test reasoning |
+| 9 | Summary and References | Key takeaways, cited sources, link to the folder's comparison notebook |
 
-Keep a section that does not apply and say why in one line.
+If a section does not apply, say why in one line. A non-algorithm topic (a language feature, a tool) keeps the same order.
 
-Older scaffolds have 17 sections. When you develop one, add *Comparisons with Alternatives* as section 13, renumber the later headings and update the table of contents.
+## Older scaffolds
 
-## Section expectations
-
-| Section | Content |
-|---|---|
-| Conceptual Understanding, How It Works | Intuition first, then step-by-step explanation with a small worked example |
-| Mathematical Foundations | Every symbol defined; derivations explained, not just stated |
-| Python Implementation | An educational from-scratch version where it aids understanding, then the professional library version, under separate `###` headings |
-| Model Evaluation | Experiments with a baseline, stated metrics and an interpretation of the results |
-| Comparisons with Alternatives | When to prefer this approach or another, per the [comparison standards](model-comparison-standards.md) |
-| Exercises | Beginner to advanced, with hints at most; include hands-on experiments |
-| Knowledge Check | Questions that test reasoning, not recall |
+Scaffolds with 18 sections are placeholders. When developing one, replace the skeleton with this structure, drop its `TODO` comparison tables, and keep anything the learner wrote.
 
 ## Format
 
 - Valid nbformat 4.5 JSON that passes `nbformat.validate`. Never zero bytes.
 - File name: `NN_Topic_Name.ipynb`.
-- Define symbols before using them in LaTeX.
 
 ## Definition of done
 
-- No TODO placeholders remain.
+- No `TODO` placeholders remain.
 - *Restart Kernel and Run All* succeeds.
 - Random seeds are set and the dataset source is stated.
 - Code follows the [coding standards](coding-standards.md).
-- Every number and chart comes from executed code.
-- Exercises are included without their solutions inline.
+- Every experimental number and chart comes from executed code.
+- Exercises have no inline solutions.
 - Sources are cited.
+- No model comparison outside the comparison notebook.

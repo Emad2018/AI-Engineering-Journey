@@ -12,7 +12,7 @@ Prefer, in order: official documentation, original research papers, established 
 
 ## Validation
 
-Run these on every file created or changed in the batch.
+Run these yourself, one at a time, on each file before starting the next. Do not delegate review to another agent.
 
 | Check | How |
 |---|---|

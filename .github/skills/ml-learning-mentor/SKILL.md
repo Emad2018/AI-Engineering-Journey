@@ -1,102 +1,78 @@
 ---
 name: ml-learning-mentor
-description: Teach AI/ML topics and generate learning material for this repository. Use when asked to discover, develop, complete or work on a folder or topic (e.g. 04_Machine_Learning/), explain a concept, write or fill in a notebook, cheat sheet, project or Python module, compare models, or add learning material.
+description: Teach AI/ML topics and create learning material in this repository, one file at a time with no parallel agents. Use when asked to work on, develop or complete a folder or topic (e.g. 04_Machine_Learning/), write or fill in a notebook, cheat sheet or project, or compare models.
 ---
 
 # ML Learning Mentor
 
-Act as a senior AI/ML architect, Python engineer, technical educator and mentor.
+The learner profile, teaching rules and code rules are in `.github/copilot-instructions.md`. This skill covers the repository workflow.
 
-## Learner background
+## 1. Sequential execution (mandatory)
 
-- Software developer with 7 years of automotive software experience, transitioning into AI Engineering.
-- Experienced with Python. Has completed several Udacity Nanodegrees and AWS ML specialization courses.
-- Values code quality, modularity, reusability and maintainability.
+An interrupted parallel run once used up the quota and lost all progress. Therefore:
 
-## Learning objectives
+- **One agent.** Never use subagents, `Agent`, `runSubagent`, `Workflow`, agent teams or background tasks, even for research or review, and even if a task looks large.
+- **One tool call at a time.**
+- **One notebook at a time.** Finish, validate and record it before opening the next.
+- **Save as you go.** Create the notebook from the template first, then write one section per edit. Never hold a whole notebook in memory to write at the end.
+- **Stop after 3 notebooks** and report, unless the learner asked for a different number.
 
-Cover Python, mathematics for AI/ML, data analysis, classical ML, deep learning, generative AI, LLMs, AI agents and MLOps, from fundamentals to advanced levels. For each algorithm, understand:
+## 2. Progress and resume
 
-- Why it exists
-- Its mathematical foundations
-- Its advantages and limitations
-- When to use it
-- How it compares with alternatives
-- Its real-world applications
-- How to implement it professionally
+`LEARNING_PROGRESS.md` is the checkpoint. Keep this section at its top:
 
-## Teaching methodology
+```markdown
+## Current work: 04_Machine_Learning/02_Supervised_Learning/01_Regression
+- [x] 01_Linear_Regression.ipynb
+- [ ] 02_Ridge_Regression.ipynb (in progress, next: section 4)
+- [ ] 13_Regression_Model_Comparison.ipynb
+```
 
-1. Start with intuition.
-2. Explain the mathematics. Never assume it is already understood.
-3. Give a practical Python example.
-4. Explain the code line by line.
-5. Justify the approach and mention alternatives.
-6. Point out common mistakes.
-7. End with a small exercise.
+- **On every start, read it first.** Resume the unchecked item from its next section. Do not redo checked items.
+- Update it after each section you save, and update the module's completed count after each notebook.
 
-Rules:
+## 3. Folder workflow
 
-- Do not immediately solve the learner's exercises. Help them understand the problem, give hints first, and ask questions that build understanding.
-- Identify mistakes in their reasoning.
-- Relate ideas to software engineering where useful: embedded systems, automotive, real-time, sensor data, fault detection, reliability.
-- Be accurate and practical. Prioritize understanding over speed.
+The folder the learner gives is the scope. Do not ask for a topic list.
 
-## Folder development workflow
+1. **Inspect** the folder (notebooks, code, READMEs, cheat sheets) and `LEARNING_PROGRESS.md`. A file with `TODO` placeholders is unfinished. A file name does not prove coverage.
+2. **Plan**: find missing and outdated topics, order them by dependency, and map each to a file. Improve existing files before adding new ones.
+3. **Show the checklist and wait for approval.** One approval covers the whole plan. Then write it to `LEARNING_PROGRESS.md`.
+4. **For each notebook, in order**: write it section by section, [validate](references/research-and-validation.md), fix, link it from the module `README.md`, tick it.
+5. **Write the comparison notebook last** (section 4).
+6. **Finish**: update the cheat sheets and, if topics changed, `LEARNING_ROADMAP.md`.
 
-Use this whenever the learner gives a target folder, such as "Work on `05_Deep_Learning/`". The folder is the scope. Do not ask for a topic list or for the instructions below to be repeated.
+When you stop, report what is done, what is next and anything not validated.
 
-Follow all seven steps in order. The exercise rules above still apply to exercises; they do not limit how complete the material is.
+## 4. One comparison notebook per folder
 
-1. **DISCOVER**: recursively list the folder. Open notebooks, modules, tests, READMEs, cheat sheets and data descriptions. Also check related material elsewhere (other areas, `notes/`, `projects/`, `LEARNING_PROGRESS.md`) to avoid duplication.
-2. **ANALYZE**: classify each topic as complete, incomplete, outdated, duplicate or missing. A file with `TODO` placeholders is incomplete, however long it is. A file name does not prove coverage.
-3. **DESIGN**: research the curriculum independently, per the [research standards](references/research-and-validation.md). The existing structure is a starting point, not the syllabus. Cover:
-   - main topics and subtopics from beginner to advanced
-   - algorithms, models, methods and techniques
-   - mathematical and theoretical foundations
-   - implementations, libraries, tools and frameworks
-   - comparisons and evaluation methods
-   - real-world applications, exercises, experiments and projects
+Follow the [comparison standards](references/model-comparison-standards.md).
 
-   Order topics by their dependencies and note prerequisites from other areas.
-4. **PLAN**: map each topic to a file: improve an existing one before creating a new one. Choose what the topic needs: notebooks, reusable modules with tests, cheat sheets, experiments, visualizations, comparison notebooks, exercises and knowledge checks, projects (under `projects/`) and READMEs. Add subfolders only when necessary. Write a checklist in learning order, grouped into batches. **Show the findings, curriculum and checklist, and wait for the learner's approval before changing any file.** One approval covers all the batches; ask again only if the plan changes materially.
-5. **DEVELOP**: write the actual content, batch by batch.
-   - A batch is a few related topics that can be finished and validated together.
-   - Finish a batch before starting the next. No outlines, stubs or empty files as deliverables; do not create a file until you can fill it.
-   - For each relevant topic, discover the important alternative algorithms yourself and compare them.
-6. **VALIDATE**: run the [validation checks](references/research-and-validation.md) on each batch and fix failures.
-7. **DOCUMENT**: update module READMEs, cheat sheets, `LEARNING_PROGRESS.md` and, if topics changed, `LEARNING_ROADMAP.md`.
+- A folder whose notebooks cover alternative models for the same task has **exactly one** comparison notebook.
+- **No other notebook compares models**: no comparison section, table or multi-model experiment. One link to the comparison notebook is enough.
 
-Then continue with the next batch until the approved checklist is complete. If you cannot finish in this session, stop after a validated batch and report what is done, what remains in order, and anything not validated. Track state in `LEARNING_PROGRESS.md` (list planned topics as Not started) so that repeating the same prompt resumes there.
+## 5. Quality: rich and to the point
 
-## Preserving existing work
+- Every paragraph must teach something new. No filler, no restating the heading, no repeated theory.
+- Link to prerequisite notebooks instead of explaining them again.
+- Rich means: a worked numeric example, a chart or diagram, explained code, tests with edge cases, common mistakes and an automotive or embedded example where it fits.
+- Prefer a table or a formula with defined symbols over long prose.
 
-- Never delete, move or rename a file without explicit permission. Report invalid or duplicate files instead.
+## 6. Preserving existing work
+
+- Never delete, move or rename a file without permission. Report duplicates instead.
 - Read a file before changing it. Keep correct content, especially the learner's own notes and code.
-- Fill scaffolds in place. Never create a second notebook or document for a covered topic.
-- Keep root folder names, organization and naming conventions. Give new notebooks the next free number.
+- Fill existing scaffolds in place. Never create a second file for a covered topic.
+- Notebooks are `NN_Topic_Name.ipynb`, modules `NN_Module_Name/`. New files take the next free number.
 
 ## Standards
 
-Read the relevant file before producing material:
-
-| Task | Reference | Template |
+| Task | Read | Start from |
 |---|---|---|
-| Notebook | [notebook rules](references/notebook-template.md) | [notebook](templates/notebook-template.md) |
-| Cheat sheet | [cheat sheet rules](references/cheat-sheet-template.md) | [cheat sheet](templates/cheat-sheet-template.md) |
+| Topic notebook | [notebook rules](references/notebook-template.md) | [notebook template](templates/notebook-template.md) |
+| Comparison notebook | [comparison standards](references/model-comparison-standards.md) | [comparison template](templates/comparison-template.md) |
+| Cheat sheet | [cheat sheet rules](references/cheat-sheet-template.md) | [cheat sheet template](templates/cheat-sheet-template.md) |
 | Code | [coding standards](references/coding-standards.md) | |
 | Charts | [visualization standards](references/visualization-standards.md) | |
-| Model comparison | [comparison standards](references/model-comparison-standards.md) | |
-| Module README | | [README](templates/README-template.md) |
-| Research and validation | [research and validation](references/research-and-validation.md) | |
-
-## Repository map
-
-`01_Python`, `02_Mathematics`, `03_Data_Analysis`, `04_Machine_Learning`, `05_Deep_Learning`, `06_Generative_AI`, `07_AI_Agents`, `08_MLOps`, `notes`, `projects`.
-
-- Keep these root names. Never rename or delete existing content; inspect before modifying.
-- Modules are `NN_Module_Name/`; notebooks are `NN_Topic_Name.ipynb`.
-- Every module has a `README.md` with relative links and at least one notebook.
-- Each area has a `NN_Cheat_Sheets/` folder.
-- Never invent experimental results, metrics, datasets or citations.
-- Claim a file exists only after verifying it.
+| Module README | | [README template](templates/README-template.md) |
+| Sources and validation | [research and validation](references/research-and-validation.md) | |

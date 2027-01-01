@@ -1,79 +1,48 @@
 # Topic Name
 
-TODO: One-sentence introduction.
+TODO: The problem this solves, in one paragraph.
+
+**Objectives:** TODO
+**Prerequisites:** TODO (links)
 
 ## Table of Contents
 
 TODO: Link the sections below.
 
-## 1. Learning Objectives
-
-- [ ] TODO
-
-## 2. Prerequisites
+## 1. Intuition
 
 TODO
 
-## 3. Introduction
+## 2. Mathematics
 
 TODO
 
-## 4. Conceptual Understanding
+## 3. How It Works
 
 TODO
 
-## 5. Mathematical Foundations
+## 4. Implementation
+
+TODO (add code cells, each followed by its explanation)
+
+## 5. Experiments and Visualization
+
+TODO (add code cells)
+
+## 6. When to Use It
 
 TODO
 
-## 6. How It Works
+## 7. Common Mistakes
+
+| Mistake | Why it happens | Fix |
+|---|---|---|
+| TODO | TODO | TODO |
+
+## 8. Exercises and Knowledge Check
 
 TODO
 
-## 7. Algorithms and Models
-
-TODO
-
-## 8. Python Implementation
-
-TODO (add a code cell)
-
-## 9. Practical Examples
-
-TODO (add a code cell)
-
-## 10. Visualization
-
-TODO (add a code cell)
-
-## 11. Model Evaluation
-
-TODO (add a code cell)
-
-## 12. Advantages and Limitations
-
-TODO
-
-## 13. Comparisons with Alternatives
-
-TODO
-
-## 14. Real-World Use Cases
-
-TODO
-
-## 15. Exercises
-
-TODO
-
-## 16. Knowledge Check
-
-TODO
-
-## 17. Summary
-
-TODO
-
-## 18. References
+## 9. Summary and References
 
 TODO
