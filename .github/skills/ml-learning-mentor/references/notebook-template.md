@@ -22,7 +22,7 @@ If a section does not apply, say why in one line. A non-algorithm topic (a langu
 
 ## Older scaffolds
 
-Scaffolds with 18 sections are placeholders. When developing one, replace the skeleton with this structure, drop its `TODO` comparison tables, and keep anything the learner wrote.
+Scaffolds with 17 sections are placeholders. When developing one, replace the skeleton with this structure, drop its `TODO` comparison tables, and keep anything the learner wrote.
 
 ## Format
 

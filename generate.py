@@ -13,7 +13,7 @@ SECTIONS = [
     "Learning Objectives", "Prerequisites", "Introduction", "Conceptual Understanding",
     "Mathematical Foundations", "How It Works", "Algorithms and Models",
     "Python Implementation", "Practical Examples", "Visualization", "Model Evaluation",
-    "Advantages and Limitations", "Comparisons with Alternatives", "Real-World Use Cases",
+    "Advantages and Limitations", "Real-World Use Cases",
     "Exercises", "Knowledge Check", "Summary", "References",
 ]
 CRITERIA = [
@@ -77,20 +77,19 @@ def notebook(name: str, topic: str, area: str, prereq: str, path_key: str) -> st
         "Conceptual Understanding": "TODO: Intuition and key terms.",
         "Mathematical Foundations": "TODO: Notation, formulas and derivations.",
         "How It Works": "TODO: Step-by-step explanation.",
-        "Algorithms and Models": "TODO: Variants and how they compare.",
+        "Algorithms and Models": "TODO: Variants of this method.",
         "Python Implementation": "TODO: Modular, typed and documented code.",
         "Practical Examples": "TODO: Worked examples on a catalogued dataset.",
         "Visualization": "TODO: Charts that build intuition.",
         "Model Evaluation": "TODO: Metrics and validation. Report only results you actually ran.",
         "Advantages and Limitations": "TODO: Strengths, weaknesses, assumptions and common mistakes.",
-        "Comparisons with Alternatives": "TODO: Alternative approaches and when to prefer each.",
         "Real-World Use Cases": "TODO: Applications, including automotive or embedded examples where relevant.",
         "Exercises": "1. TODO: Beginner exercise.\n2. TODO: Intermediate exercise.\n3. TODO: Advanced exercise.",
         "Knowledge Check": "1. TODO: Why does this exist?\n2. TODO: When should you not use it?",
         "Summary": "TODO: Key takeaways.",
         "References": "- TODO: Add primary sources. See `REFERENCES.md` at the repository root.",
     }
-    if "Comparison" in name or "_vs_" in name or area in ("Classical Machine Learning", "Deep Learning"):
+    if "Comparison" in name:
         table = "\n".join(f"| {c} | TODO |" for c in CRITERIA)
         bodies["Algorithms and Models"] += f"\n\n| Comparison criterion | Notes |\n|---|---|\n{table}"
     for i, section in enumerate(SECTIONS, 1):
@@ -122,8 +121,7 @@ def cheat_sheets(folder: str, area: str, topics: dict, cheat: str, extra: str) -
     for name in files:
         head = f"# {area}: {title(name)}\n\n> Placeholder. Fill in as you complete each module.\n"
         if name == "04_Model_Comparison":
-            body = "\n| Criterion | Option A | Option B | Option C |\n|---|---|---|---|\n" + "\n".join(
-                f"| {c} | TODO | TODO | TODO |" for c in CRITERIA)
+            body = "\nModels are compared only in each folder's comparison notebook. Link them here."
         else:
             columns = {
                 "01_Concepts_Cheat_Sheet": "| Concept | One-line explanation | When to use |",
