@@ -4,25 +4,35 @@ For topic notebooks. Comparison notebooks follow the [comparison standards](mode
 
 ## Structure
 
-A `# Topic Name` title, one-paragraph introduction (the problem it solves), learning objectives, prerequisites as links, and a table of contents. Then these `##` sections:
+Every notebook has the same frame. Only the middle depends on the topic type.
 
-| # | Section | Content |
+**Start:** `# Topic Name`, a one-paragraph introduction (the problem it solves), objectives, prerequisites as links, table of contents, then **Intuition**.
+**End:** **Common Mistakes** (mistake, cause, fix), **Exercises and Knowledge Check** (hints only, no solutions), **Summary and References**.
+
+| Topic type | Template | Middle sections |
 |---|---|---|
-| 1 | Intuition | Why it exists, the core idea, an everyday or automotive analogy |
-| 2 | Mathematics | Define each symbol before use; explain each derivation step; one numeric example by hand |
-| 3 | How It Works | The algorithm step by step, with a diagram or small trace |
-| 4 | Implementation | `### From scratch` (if it aids understanding) and `### With the library`; each code cell followed by a line-by-line explanation and the reason for each design choice; tests with edge cases |
-| 5 | Experiments and Visualization | Real or labelled synthetic data, simple baseline, metrics, charts, the effect of the main hyperparameters, interpretation |
-| 6 | When to Use It | Strengths, limitations, assumptions, key hyperparameters, complexity, real-world uses. About this method only |
-| 7 | Common Mistakes | Mistake, why it happens, fix |
-| 8 | Exercises and Knowledge Check | Beginner to advanced, hints only, no solutions; questions that test reasoning |
-| 9 | Summary and References | Key takeaways, cited sources, link to the folder's comparison notebook |
+| Algorithm or model | [notebook](../templates/notebook-template.md) | Mathematics, How It Works, Implementation, Experiments and Visualization, When to Use It |
+| Math concept | [concept](../templates/concept-template.md) | Definition and Notation, Worked Examples, Check in Code, Where ML Uses It |
+| Language or library | [library](../templates/library-template.md) | How It Works, Examples and Tests, When to Use It |
+| Tool or system | [tool](../templates/tool-template.md) | Architecture, Hands-on Setup, Troubleshooting, Production Use |
 
-If a section does not apply, say why in one line. A non-algorithm topic (a language feature, a tool) keeps the same order.
+Choose the type while planning and show it in the checklist. Drop a section that does not apply, saying why in one line. Do not invent new sections.
+
+## Section expectations
+
+| Section | Content |
+|---|---|
+| Mathematics, Definition and Notation | Define each symbol before use; explain each step |
+| Worked Examples | Small numbers, solved step by step |
+| How It Works, Architecture | Step by step, with a diagram or trace |
+| Implementation | From scratch where it aids understanding, then the library version |
+| Any code cell | Followed by a line-by-line explanation and the reason for each design choice; tests with edge cases |
+| Experiments and Visualization | Baseline, metrics, charts, effect of the main hyperparameters, interpretation |
+| When to Use It, Production Use | Strengths, limitations, real-world uses, about this topic only |
 
 ## Older scaffolds
 
-Scaffolds with 17 sections are placeholders. When developing one, replace the skeleton with this structure, drop its `TODO` comparison tables, and keep anything the learner wrote.
+Scaffolds with 17 sections are placeholders. When developing one, replace the skeleton with the template for its topic type, drop its `TODO` comparison tables, and keep anything the learner wrote.
 
 ## Format
 

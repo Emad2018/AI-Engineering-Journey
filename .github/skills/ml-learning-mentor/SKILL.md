@@ -69,7 +69,7 @@ Follow the [comparison standards](references/model-comparison-standards.md).
 
 | Task | Read | Start from |
 |---|---|---|
-| Topic notebook | [notebook rules](references/notebook-template.md) | [notebook template](templates/notebook-template.md) |
+| Topic notebook | [notebook rules](references/notebook-template.md) | Pick by topic type: [algorithm](templates/notebook-template.md), [concept](templates/concept-template.md), [library](templates/library-template.md), [tool](templates/tool-template.md) |
 | Comparison notebook | [comparison standards](references/model-comparison-standards.md) | [comparison template](templates/comparison-template.md) |
 | Cheat sheet | [cheat sheet rules](references/cheat-sheet-template.md) | [cheat sheet template](templates/cheat-sheet-template.md) |
 | Code | [coding standards](references/coding-standards.md) | |
